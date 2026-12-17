@@ -2,11 +2,11 @@
 
 Include the following in your **2-page PDF report**:
 
-- **GitHub Repository Link:** `https://github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio`
+- **GitHub Repository Link:** https://github.com/ShreyasLoL/HackerRank-3rdSem-Portfolio
 - **HackerRank Profile URL:** https://www.hackerrank.com/profile/shreyasisutrave1
 
 ## Reflective Summary on Algorithmic Optimization Techniques (~200 words)
 
-Completing the five mandatory HackerRank challenges reinforced how choosing the right data structure and traversal strategy directly determines both time and space efficiency. In **Diagonal Difference**, instead of scanning the entire N×N matrix with nested loops in O(N²) time, indexing `arr[i][i]` and `arr[i][n - 1 - i]` in a single loop computes both diagonal sums in O(N) time and O(1) auxiliary space. In **Sparse Arrays**, a naive nested comparison between `queries` and `stringList` takes O(N × Q) time; pre-computing a frequency hash map reduced query lookups to O(1) average time, bringing total complexity down to O(N + Q) with O(N) space for the map.
+Completing these HackerRank challenges reinforced how choosing the right data structure and algorithmic technique directly determines both time and space efficiency. In **Array Manipulation**, applying range updates naively takes O(N × Q) time, which times out on large inputs; using a difference array with a single prefix-sum pass reduced the complexity to O(N + Q) time and O(N) space. Similarly, in **Sparse Arrays**, pre-computing a frequency hash map reduced query lookups from O(N × Q) to O(N + Q) time.
 
-Working on **Dynamic Array** demonstrated how modular arithmetic (`(x ^ lastAnswer) % n`) and dynamic list resizing handle non-uniform sequence queries in O(N + Q) time without pre-allocating oversized static matrices. Finally, **Compare the Triplets** and **Time Conversion** highlighted constant-time O(1) implementation discipline—cleanly handling fixed-size inputs and edge cases like `12:xx:xxAM` and `12:xx:xxPM` without unnecessary allocations. Overall, analyzing theoretical Big-O complexity alongside empirical test cases built a stronger habit of optimizing before submitting.
+Working on **Dynamic Array** demonstrated how modular arithmetic (`(x ^ lastAnswer) % n`) and dynamic vector resizing handle non-uniform sequence queries in O(N + Q) time without pre-allocating oversized static matrices. In **Left Rotation**, in-place `std::rotate` achieved O(N) time with O(1) auxiliary space, while **2D Array - DS** computed all 16 hourglass sums in constant O(1) time and space. Finally, **Jenny's Subtrees** highlighted how BFS radius extraction combined with AHU tree-isomorphism hashing detects structurally identical subtrees cleanly. Overall, analyzing theoretical Big-O complexity before coding built a stronger habit of writing optimal C++ solutions.
